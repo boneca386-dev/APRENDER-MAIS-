@@ -1,0 +1,346 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8f7ff;
+    color: #29234d;
+}
+
+/* CABEÇALHO */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #5426a8;
+}
+
+.logo span {
+    color: #f5a623;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #393052;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #713bd1;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn-entrar {
+    background: #5426a8;
+    color: white;
+    padding: 12px 28px;
+}
+
+.btn-entrar:hover,
+.btn-comecar:hover {
+    background: #371575;
+}
+
+/* APRESENTAÇÃO PRINCIPAL */
+
+main {
+    width: 100%;
+}
+
+.apresentacao {
+    min-height: 530px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 55px 7%;
+    background: linear-gradient(120deg, #f2edff, #ffffff);
+    gap: 35px;
+}
+
+.texto {
+    flex: 1;
+    max-width: 550px;
+}
+
+.texto h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    color: #49218e;
+    margin-bottom: 22px;
+}
+
+.texto p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #625b72;
+    margin-bottom: 28px;
+}
+
+.btn-comecar {
+    background: #713bd1;
+    color: white;
+    padding: 16px 30px;
+    font-size: 16px;
+}
+
+.imagem {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+
+.imagem img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 20px;
+    object-fit: contain;
+}
+
+/* BENEFÍCIOS */
+
+.beneficios {
+    padding: 65px 7%;
+    text-align: center;
+    background: white;
+}
+
+.beneficios h2 {
+    font-size: 32px;
+    color: #49218e;
+    margin-bottom: 15px;
+}
+
+.beneficios > p {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    color: #625b72;
+    line-height: 1.7;
+}
+
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.cartao {
+    background: #f7f3ff;
+    padding: 30px 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(65, 30, 120, 0.08);
+}
+
+.cartao h3 {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.cartao h4 {
+    color: #5426a8;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.cartao p {
+    color: #625b72;
+    line-height: 1.6;
+}
+/* ÁREA DO ESTUDANTE */
+
+.area-estudante {
+    padding: 65px 7%;
+    text-align: center;
+    background: #f2edff;
+}
+
+.area-estudante h2 {
+    font-size: 32px;
+    color: #49218e;
+    margin-bottom: 15px;
+}
+
+.area-estudante > p {
+    color: #625b72;
+    margin-bottom: 35px;
+}
+
+.area-estudante .cartoes {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #35136f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* CELULARES E TABLETS */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 18px;
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 6%;
+    }
+
+    .texto h1 {
+        font-size: 34px;
+    }
+
+    .imagem img {
+        max-width: 380px;
+    }
+
+    .cartoes {
+        grid-template-columns: 1fr;
+    }
+}
+/* ASSISTENTE VIRTUAL ANA */
+
+#ana-assistente {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+#ana-botao {
+    width: 100px;
+    height: 100px;
+    padding: 0;
+    border: 3px solid #713bd1;
+    border-radius: 50%;
+    background: white;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+#ana-botao img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#ana-chat {
+    width: 320px;
+    max-width: calc(100vw - 30px);
+    background: white;
+    border: 2px solid #713bd1;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+    overflow: hidden;
+    text-align: left;
+}
+
+#ana-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #5426a8;
+    color: white;
+}
+
+#ana-fechar {
+    color: white;
+    background: transparent;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+#ana-mensagens {
+    padding: 14px;
+    max-height: 180px;
+    overflow-y: auto;
+    color: #29234d;
+    line-height: 1.5;
+}
+
+#ana-opcoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 0 12px 12px;
+}
+
+#ana-opcoes button {
+    padding: 9px;
+    border-radius: 10px;
+    background: #f2edff;
+    color: #49218e;
+    cursor: pointer;
+}
+
+#ana-enviar {
+    display: flex;
+    gap: 6px;
+    padding: 10px;
+    border-top: 1px solid #eee;
+}
+
+#ana-pergunta {
+    min-width: 0;
+    flex: 1;
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#ana-enviar-botao {
+    padding: 9px 12px;
+    color: white;
+    background: #5426a8;
+    cursor: pointer;
+}

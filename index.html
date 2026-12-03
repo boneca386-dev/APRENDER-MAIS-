@@ -1,0 +1,612 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APRENDER+ | Educação para todos</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">APRENDER<span>+</span></div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#pagina-cursos">Cursos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <button class="btn-entrar" onclick="abrirLogin()">Entrar</button>
+<button class="btn-entrar" onclick="sairAluno()">Sair / Novo aluno</button>
+        </header>
+
+    <main id="inicio">
+
+        <section class="apresentacao">
+
+            <div class="texto">
+                <h1>Seu futuro começa com a educação!</h1>
+
+                <p>
+                    Aprenda no seu ritmo, descubra novas habilidades
+                    e transforme seu futuro com o APRENDER+.
+                </p>
+
+              <button class="btn-comecar" onclick="document.getElementById('cadastro').scrollIntoView({behavior:'smooth'})">
+    Começar a aprender
+</button>
+</div>
+
+<div class="imagem">
+    <img src="./menina.png.png" alt="Estudante do APRENDER+" style="display:block; width:400px; height:auto;">
+</div>
+        </section>
+<!-- CADASTRO DO ESTUDANTE -->
+<section class="cadastro" id="cadastro">
+
+    <h2>Faça seu cadastro no APRENDER+</h2>
+
+    <p>Comece sua jornada de aprendizagem!</p>
+
+    <form id="meu-formulario">
+        <label for="nome">Nome completo:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+        <label for="senha">Crie uma senha:</label>
+        <input type="password" id="senha" placeholder="Crie uma senha" required>
+
+        <button type="submit">Criar minha conta</button>
+    </form>
+    <p id="mensagem-dinamica"></p>
+
+</section>
+        <section class="beneficios" id="sobre">
+
+            <h2>Educação acessível para todos</h2>
+
+            <p>
+                Uma plataforma criada para respeitar seu ritmo,
+                identificar suas dificuldades e ajudar você a evoluir.
+            </p>
+
+            <div class="cartoes">
+                <div class="cartao">
+                    <h3>📖</h3>
+                    <h4>Aprendizado personalizado</h4>
+                    <p>Conteúdos adaptados ao seu nível de conhecimento.</p>
+                </div>
+
+                <div class="cartao">
+                    <h3>💻</h3>
+                    <h4>Estude onde quiser</h4>
+                    <p>Acesse seus estudos de diferentes dispositivos.</p>
+                </div>
+
+                <div class="cartao">
+                    <h3>🌟</h3>
+                    <h4>Evolua sempre</h4>
+                    <p>Acompanhe seu progresso e conquiste seus objetivos.</p>
+                </div>
+            </div>
+
+        </section>
+<!-- ÁREA DO ESTUDANTE -->
+<section class="area-estudante" id="area-estudante">
+
+    <h2>Minha área de aprendizagem</h2>
+
+    <p>Continue sua jornada no APRENDER+!</p>
+
+    <div class="cartoes">
+
+        <div class="cartao" onclick="document.getElementById('pagina-cursos').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">
+
+    <h3>📚</h3>
+    <h4>Meus cursos</h4>
+    <p>Acesse seus cursos e continue aprendendo.</p>
+
+</div>
+
+    <div class="cartao" onclick="document.getElementById('pagina-atividades').style.display='block'; document.getElementById('pagina-atividades').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">
+
+    <h3>✏️</h3>
+    <h4>Minhas atividades</h4>
+    <p>Pratique seus conhecimentos.</p>
+
+</div>
+
+       <div class="cartao">
+    <h3>📊</h3>
+    <h4>Meu progresso</h4>
+    <p id="texto-progresso">Você acertou 0 de 2 perguntas.</p>
+    <p id="porcentagem-progresso">0% de aproveitamento</p>
+</div>
+
+        <div class="cartao">
+            <h3>🏆</h3>
+          <div class="cartao">
+    <h3>🏆</h3>
+    <h4>Minhas conquistas</h4>
+    <p id="mensagem-conquista">Suas conquistas aparecerão aqui!</p>
+</div>
+    </div>
+
+</section>
+<!-- PÁGINA DE CURSOS -->
+<section id="pagina-cursos" class="area-estudante">
+
+    <h2>📚 Meus cursos</h2>
+
+    <p>Escolha o curso que deseja estudar!</p>
+
+    <div class="cartoes">
+
+    <div class="cartao" onclick="document.getElementById('aula-portugues').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">
+        <h3>📖</h3>
+        <h4>Português</h4>
+        <p>Aprenda a ler, escrever e interpretar textos.</p>
+    </div>
+
+    <div class="cartao" onclick="document.getElementById('aula-matematica').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">
+        <h3>🔢</h3>
+        <h4>Matemática</h4>
+        <p>Aprenda números, operações e resolução de problemas.</p>
+    </div>
+
+    <div class="cartao" onclick="document.getElementById('aula-ciencias').style.display='block'; document.getElementById('aula-ciencias').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">
+        <h3>🔬</h3>
+        <h4>Ciências</h4>
+        <p>Descubra o corpo humano, a natureza e o meio ambiente.</p>
+    </div>
+
+    <div class="cartao" onclick="document.getElementById('aula-programacao').style.display='block'; document.getElementById('aula-programacao').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">
+        <h3>💻</h3>
+        <h4>Programação</h4>
+        <p>Aprenda lógica, HTML, CSS e JavaScript.</p>
+    </div>
+
+</div>
+
+</section>
+
+<!-- AULA DE PORTUGUÊS -->
+<section id="aula-portugues" class="area-estudante">
+
+    <h2>📖 Aula 1 – Leitura e interpretação de textos</h2>
+
+    <h3>A importância da leitura no dia a dia</h3>
+
+    <p>
+        Maria trabalha durante o dia e estuda à noite.
+        Ela sabe que a educação pode abrir novas oportunidades.
+        Todos os dias, reserva alguns minutos para ler e aprender
+        algo novo. Seu sonho é concluir os estudos e conseguir
+        um emprego melhor.
+    </p>
+
+<h3>Conteúdo da aula</h3>
+
+<p>
+    Leia novamente o texto de Maria e reflita sobre a importância
+    dos estudos e da leitura no dia a dia.
+</p>
+
+<p>
+    Quando terminar de estudar, acesse Minhas atividades
+    para responder às perguntas e testar seus conhecimentos.
+</p>
+</section>
+
+<!-- AULA DE MATEMÁTICA -->
+<section id="aula-matematica" class="area-estudante" style="display:none;">
+
+    <h2>🔢 Aula 1 – Adição e subtração</h2>
+
+    <h3>Aprendendo as operações matemáticas</h3>
+
+    <p>
+        A adição é usada para juntar quantidades.
+        A subtração é usada para retirar uma quantidade de outra.
+    </p>
+
+    <h3>Exemplos</h3>
+
+    <p>5 + 3 = 8 (adição)</p>
+    <p>10 - 4 = 6 (subtração)</p>
+
+    <p>
+        Agora que você aprendeu, acesse Minhas atividades
+        para responder aos exercícios de Matemática.
+    </p>
+
+</section>
+
+<!-- AULA DE CIÊNCIAS -->
+<section id="aula-ciencias" class="area-estudante" style="display:none;">
+
+    <h2>🔬 Aula – Higienização correta das mãos</h2>
+
+    <h3>A importância da higiene das mãos</h3>
+
+    <p>
+        A higienização correta das mãos ajuda a prevenir
+        infecções e proteger a saúde das pessoas.
+    </p>
+
+    <h3>Conheça as etapas da lavagem das mãos</h3>
+
+    <img
+        src="./higienizacao_maos_passos.gif"
+        alt="Animação com as etapas da higienização das mãos"
+        style="width:100%; max-width:800px; height:auto; border-radius:15px;"
+    >
+
+    <p>
+        Observe cada etapa e pratique os movimentos corretamente.
+    </p>
+
+</section>
+<!-- AULA DE PROGRAMAÇÃO -->
+<section id="aula-programacao" class="area-estudante" style="display:none;">
+
+    <h2>💻 Programação – Primeiros passos</h2>
+
+    <p>Aprenda a criar páginas e conhecer o mundo da programação, começando do zero!</p>
+
+    <h3>1. Introdução à programação</h3>
+
+    <p><strong>O que é programação?</strong></p>
+    <p>Programação é o processo de criar instruções para que computadores, celulares e outros dispositivos realizem tarefas.</p>
+
+    <p><strong>Para que servem os programas?</strong></p>
+    <p>Os programas ajudam a realizar atividades, como enviar mensagens, assistir a vídeos, estudar, fazer compras e organizar informações.</p>
+
+    <p><strong>Onde encontramos programação no dia a dia?</strong></p>
+    <p>Encontramos programação em aplicativos de celular, caixas eletrônicos, jogos, sites, semáforos e sistemas de atendimento.</p>
+
+    <h3>2. Lógica de programação</h3>
+
+    <p><strong>O que são algoritmos?</strong></p>
+    <p>Algoritmo é uma sequência organizada de passos para resolver um problema ou realizar uma tarefa.</p>
+
+    <p><strong>Sequência de instruções</strong></p>
+    <p>Imagine preparar um café: primeiro pegar a xícara, depois colocar o café, acrescentar água e, por último, misturar.</p>
+
+    <p><strong>Como resolver problemas passo a passo?</strong></p>
+    <p>É importante entender o problema, organizar as etapas e seguir as instruções na ordem correta.</p>
+
+    <h3>3. Conhecendo HTML</h3>
+
+    <p><strong>Como criar uma página de internet?</strong></p>
+    <p>HTML é a linguagem utilizada para estruturar o conteúdo de uma página, como títulos, textos, imagens e links.</p>
+
+    <p><strong>Títulos, textos, imagens e links</strong></p>
+    <p>Os títulos organizam os assuntos, os textos apresentam informações, as imagens ilustram o conteúdo e os links permitem acessar outras páginas.</p>
+
+    <p><strong>Primeiro exemplo prático</strong></p>
+
+    <pre>
+&lt;h1&gt;Minha primeira página&lt;/h1&gt;
+&lt;p&gt;Estou aprendendo programação!&lt;/p&gt;
+    </pre>
+
+    <h3>4. Conhecendo CSS</h3>
+
+    <p><strong>Cores, fontes e tamanhos</strong></p>
+    <p>CSS é utilizado para definir a aparência de uma página, permitindo escolher cores, fontes, tamanhos e estilos.</p>
+
+    <p><strong>Como organizar uma página?</strong></p>
+    <p>Podemos organizar textos, imagens, cartões e outros elementos para deixar o conteúdo mais claro e agradável.</p>
+
+    <p><strong>Criando um visual bonito</strong></p>
+
+    <pre>
+body {
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+h1 {
+    color: blue;
+}
+    </pre>
+
+    <h3>5. Conhecendo JavaScript</h3>
+
+    <p><strong>Como fazer botões funcionarem?</strong></p>
+    <p>JavaScript permite criar ações e interações em uma página, como responder ao clique de um botão.</p>
+
+    <p><strong>Variáveis e funções</strong></p>
+    <p>Variáveis guardam informações. Funções agrupam instruções para executar determinadas tarefas.</p>
+
+    <p><strong>Pequena interação</strong></p>
+
+    <pre>
+function cumprimentar() {
+    alert("Olá! Estou aprendendo programação!");
+}
+    </pre>
+
+    <button type="button" onclick="alert('Parabéns! Você conheceu os primeiros passos da programação!')">
+        Testar programação
+    </button>
+
+</section>
+
+
+<!-- MINHAS ATIVIDADES -->
+<section id="pagina-atividades" class="area-estudante" style="display:none;">
+
+    <h2>✏️ Minhas atividades</h2>
+
+    <p>Veja as atividades disponíveis e pratique seus conhecimentos!</p>
+
+    
+<div class="cartao">
+    <h3>📖 Atividade 1</h3>
+    <h4>Leitura e interpretação de texto</h4>
+    <p>Responda às perguntas sobre o texto de Maria estudado no curso de Português.</p>
+
+    <button type="button" onclick="document.getElementById('atividade-perguntas').style.display='block'; document.getElementById('atividade-perguntas').scrollIntoView({behavior:'smooth'})">
+        Começar atividade
+    </button>
+</div>
+
+<div id="atividade-perguntas" style="display:none;">
+
+    <h3>Atividade 1 – Interpretação de texto</h3>
+
+    <h4>1. Em qual período Maria estuda?</h4>
+
+    <label>
+        <input type="radio" name="pergunta1" value="A">
+        A) Pela manhã
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="pergunta1" value="B">
+        B) À noite
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="pergunta1" value="C">
+        C) À tarde
+    </label>
+    <br>
+
+    <button type="button" onclick="verificarResposta()">
+        Conferir resposta
+    </button>
+
+    <p id="resultado-pergunta1"></p>
+
+    <h4>2. Qual é o sonho de Maria?</h4>
+
+    <label>
+        <input type="radio" name="pergunta2" value="A">
+        A) Viajar pelo mundo.
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="pergunta2" value="B">
+        B) Concluir os estudos e conseguir um emprego melhor.
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="pergunta2" value="C">
+        C) Comprar uma casa.
+    </label>
+    <br>
+
+    <button type="button" onclick="verificarResposta2()">
+        Conferir resposta
+    </button>
+
+    <p id="resultado-pergunta2"></p>
+
+    <h3>🏆 Meu desempenho</h3>
+    <p id="pontuacao">Você acertou 0 de 2 perguntas.</p>
+
+</div>
+
+<!-- ATIVIDADE DE CIÊNCIAS -->
+<div class="cartao">
+    <h3>🔬 Atividade 2 – Ciências</h3>
+    <h4>O corpo humano e a saúde</h4>
+    <p>Responda às perguntas sobre os cuidados com a saúde.</p>
+
+    <button type="button" onclick="document.getElementById('atividade-ciencias').style.display='block'; document.getElementById('atividade-ciencias').scrollIntoView({behavior:'smooth'})">
+        Começar atividade
+    </button>
+</div>
+
+<div id="atividade-ciencias" style="display:none;">
+
+    <h3>🔬 Atividade 2 – O corpo humano e a saúde</h3>
+
+    <h4>1. Qual hábito ajuda a prevenir doenças?</h4>
+
+    <label>
+        <input type="radio" name="ciencias1" value="A">
+        A) Lavar as mãos.
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="ciencias1" value="B">
+        B) Não dormir.
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="ciencias1" value="C">
+        C) Não beber água.
+    </label>
+    <br>
+
+    <button type="button" onclick="verificarCiencias1()">
+        Conferir resposta
+    </button>
+
+    <p id="resultado-ciencias1"></p>
+
+    <h4>2. Qual alimento contribui para uma alimentação saudável?</h4>
+
+    <label>
+        <input type="radio" name="ciencias2" value="A">
+        A) Apenas doces.
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="ciencias2" value="B">
+        B) Frutas e verduras.
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="ciencias2" value="C">
+        C) Apenas refrigerantes.
+    </label>
+    <br>
+
+    <button type="button" onclick="verificarCiencias2()">
+        Conferir resposta
+    </button>
+
+    <p id="resultado-ciencias2"></p>
+
+    <h3>🏆 Meu desempenho em Ciências</h3>
+    <p id="pontuacao-ciencias">Você acertou 0 de 2 perguntas.</p>
+
+</div>
+
+
+<!-- ATIVIDADE DE MATEMÁTICA -->
+<div class="cartao">
+    <h3>🔢 Atividade 3 – Matemática</h3>
+    <h4>Adição e subtração</h4>
+    <p>Responda às perguntas sobre operações matemáticas.</p>
+
+    <button type="button" onclick="document.getElementById('atividade-matematica').style.display='block'; document.getElementById('atividade-matematica').scrollIntoView({behavior:'smooth'})">
+        Começar atividade
+    </button>
+</div>
+
+<div id="atividade-matematica" style="display:none;">
+
+    <h3>🔢 Atividade 3 – Adição e subtração</h3>
+
+    <h4>1. Quanto é 5 + 3?</h4>
+
+    <label>
+        <input type="radio" name="matematica1" value="A">
+        A) 6
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="matematica1" value="B">
+        B) 8
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="matematica1" value="C">
+        C) 10
+    </label>
+    <br>
+
+    <button type="button" onclick="verificarMatematica1()">
+        Conferir resposta
+    </button>
+
+    <p id="resultado-matematica1"></p>
+
+    <h4>2. Quanto é 10 - 4?</h4>
+
+    <label>
+        <input type="radio" name="matematica2" value="A">
+        A) 5
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="matematica2" value="B">
+        B) 7
+    </label>
+    <br>
+
+    <label>
+        <input type="radio" name="matematica2" value="C">
+        C) 6
+    </label>
+    <br>
+
+    <button type="button" onclick="verificarMatematica2()">
+        Conferir resposta
+    </button>
+
+    <p id="resultado-matematica2"></p>
+
+    <h3>🏆 Meu desempenho em Matemática</h3>
+    <p id="pontuacao-matematica">Você acertou 0 de 2 perguntas.</p>
+
+</div>
+
+
+</section>
+</main>
+
+<footer>
+    <p>© 2026 APRENDER+ | Educação que transforma vidas.</p>
+</footer>
+
+<script src="script.js"></script>
+<!-- ASSISTENTE VIRTUAL ANA -->
+<div id="ana-assistente">
+
+    <button id="ana-botao" type="button" title="Conversar com a Ana">
+        <img src="./ana.png" alt="Ana, assistente virtual do APRENDER+">
+    </button>
+
+    <div id="ana-chat" style="display:none;">
+
+        <div id="ana-cabecalho">
+            <strong>Olá! Eu sou a Ana 💜</strong>
+            <button id="ana-fechar" type="button">×</button>
+        </div>
+
+        <div id="ana-mensagens">
+            <p>Olá! Estou aqui para ajudar você a aprender. O que deseja estudar?</p>
+        </div>
+
+        <div id="ana-opcoes">
+            <button type="button" data-pergunta="Quero estudar Português">📖 Português</button>
+            <button type="button" data-pergunta="Quero estudar Matemática">🔢 Matemática</button>
+            <button type="button" data-pergunta="Quero estudar Ciências">🔬 Ciências</button>
+            <button type="button" data-pergunta="Quero ajuda no simulado">✏️ Ajuda no simulado</button>
+        </div>
+
+        <div id="ana-enviar">
+            <input type="text" id="ana-pergunta" placeholder="Digite sua dúvida...">
+            <button type="button" id="ana-enviar-botao">Enviar</button>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
+
